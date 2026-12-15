@@ -9,3 +9,7 @@ empresa. Publicado em https://texturas.cliqueecorte.com.br/ .
 - `texturas/` — as imagens, reduzidas.
 
 As imagens são dos fabricantes, que as publicam para os projetistas.
+
+Na lista: 80 imagens para 104 acabamentos do catálogo
+(o mesmo padrão em MDF e em MDP leva a mesma imagem). Cada uma com a medida
+real que mostra (mm), o veio e a soma (sha256) que o plugin confere.
