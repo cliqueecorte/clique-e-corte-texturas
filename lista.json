@@ -6226,17 +6226,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Carvalho Americano Branco Avulso",
-   "arquivo": "texturas/eulide_carvalho_americano_branco_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_carvalho_americano_branco_avulso_folha.jpg",
+   "largura": 1081,
+   "altura": 1398,
    "veio": "altura",
    "cor": [
-    205,
-    150,
-    98
+    233,
+    181,
+    129
    ],
-   "bytes": 105876,
-   "sha256": "c26aba20985fdbc2f3087e12f6d914b2d5769e7dbcf42c155c6ba427d6718f12"
+   "bytes": 323325,
+   "sha256": "572d77fea7299d4cde29a81e7955dca2a71d9d8b5a954ca0e403b5ec2ced6520"
   },
   {
    "ids": [
@@ -6244,17 +6244,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Curupixá Avulso",
-   "arquivo": "texturas/eulide_curupixa_avulso.jpg",
-   "largura": 600,
-   "altura": 1200,
+   "arquivo": "texturas/eulide_curupixa_avulso_folha.jpg",
+   "largura": 1081,
+   "altura": 796,
    "veio": "altura",
    "cor": [
-    210,
-    150,
-    73
+    202,
+    133,
+    76
    ],
-   "bytes": 143494,
-   "sha256": "ed18bc9a9ec2cbcbcfd94868f71fadef96b5ea1006af2a690a2af3172302916b"
+   "bytes": 274617,
+   "sha256": "20f1d48c80bf7e7ef66c6e50cf5d798555b0f1210a1e6dc723713ebcfa535e2b"
   },
   {
    "ids": [
@@ -6262,17 +6262,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Freijó Avulso",
-   "arquivo": "texturas/eulide_freijo_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_freijo_avulso_folha.jpg",
+   "largura": 1083,
+   "altura": 1507,
    "veio": "altura",
    "cor": [
-    207,
-    145,
-    20
+    233,
+    184,
+    116
    ],
-   "bytes": 282636,
-   "sha256": "4d215f37753e698b2655f6c6ea34656576727c4165f558b44ac6390909416581"
+   "bytes": 351823,
+   "sha256": "f311400cc0b61124ee03ea5ca250fb2326cacc0f4b5f0ccc0857f51c9bf0c015"
   },
   {
    "ids": [
@@ -6280,17 +6280,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Freijó Seriado",
-   "arquivo": "texturas/eulide_freijo_seriado.jpg",
-   "largura": 600,
-   "altura": 1200,
+   "arquivo": "texturas/eulide_freijo_seriado_folha.jpg",
+   "largura": 1082,
+   "altura": 1358,
    "veio": "altura",
    "cor": [
-    179,
-    141,
-    76
+    221,
+    166,
+    105
    ],
-   "bytes": 214140,
-   "sha256": "80bd06696e60af6c5d9576dfd8b6a753ad7033177a3d91e1b7b4181b4157f3ca"
+   "bytes": 434363,
+   "sha256": "6ffcb8df55da65f88cbec404f58bcae61f889dd7fa5b8cd54939e37748b50ba0"
   },
   {
    "ids": [
@@ -6298,17 +6298,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Jequitibá Avulso",
-   "arquivo": "texturas/eulide_jequitiba_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_jequitiba_avulso_folha.jpg",
+   "largura": 1084,
+   "altura": 804,
    "veio": "altura",
    "cor": [
-    198,
+    213,
     140,
-    61
+    81
    ],
-   "bytes": 296670,
-   "sha256": "80234e5bd1bb4140e7cb3d7d94e36ff1c7d56e5cf6c69760abe8ff9eca6cec6e"
+   "bytes": 239730,
+   "sha256": "30003e6da868ed2993ccfddbdba536a8c30a2c40b8c0c7b760ab4d78fb743745"
   },
   {
    "ids": [
@@ -6316,17 +6316,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Nogueira Avulso",
-   "arquivo": "texturas/eulide_nogueira_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_nogueira_avulso_folha.jpg",
+   "largura": 1085,
+   "altura": 1348,
    "veio": "altura",
    "cor": [
-    155,
-    105,
-    67
+    143,
+    96,
+    61
    ],
-   "bytes": 279923,
-   "sha256": "858b513b154953564927ad7b3340e383f67f34be980f6cfb046613a74c261be0"
+   "bytes": 476292,
+   "sha256": "149d83d3bf064921f975d04f314feebd07c5ffc0c9c704e2d257d97c7ee23254"
   },
   {
    "ids": [
@@ -6334,17 +6334,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Sucupira Avulso",
-   "arquivo": "texturas/eulide_sucupira_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_sucupira_avulso_folha.jpg",
+   "largura": 1084,
+   "altura": 1303,
    "veio": "altura",
    "cor": [
-    113,
-    56,
+    163,
+    96,
     28
    ],
-   "bytes": 294915,
-   "sha256": "9926e108625fcf1853c1accf5d4390923113ad5ba86c88cc1817308c37fce59f"
+   "bytes": 595560,
+   "sha256": "1a03fbb6bf20895908b239fabd126dd9f66001d08a1ce613de223c83f796cce7"
   },
   {
    "ids": [
@@ -6352,17 +6352,17 @@
    ],
    "fabricante": "Eulide",
    "nome": "Tauari Avulso",
-   "arquivo": "texturas/eulide_tauari_avulso.jpg",
-   "largura": 1200,
-   "altura": 600,
+   "arquivo": "texturas/eulide_tauari_avulso_folha.jpg",
+   "largura": 1083,
+   "altura": 1052,
    "veio": "altura",
    "cor": [
-    231,
-    174,
-    56
+    237,
+    177,
+    95
    ],
-   "bytes": 191626,
-   "sha256": "daf05e35c3831fbd907a010fd6a1cc148de8ee457a9592057b33b96555c23d8e"
+   "bytes": 273926,
+   "sha256": "a36b7bb3716ea4baecdadd4230713748d2cd5aadb474b65e814b7451f477692a"
   },
   {
    "ids": [
