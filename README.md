@@ -8,8 +8,12 @@ empresa. Publicado em https://texturas.cliqueecorte.com.br/ .
   medida real que a imagem mostra).
 - `texturas/` — as imagens, reduzidas.
 
-As imagens são dos fabricantes, que as publicam para os projetistas.
+As imagens são dos fabricantes, que as publicam para os projetistas:
+a Guararapes (a pasta de texturas do site dela), a Arauco, a Duratex e a
+Eucatex (a imagem do padrão na página de cada produto). A Eulide não
+publica texturas: as lâminas dela vêm das fotos da loja Madeiranit, com a
+face endireitada e espelhada como a lâmina casada.
 
-Na lista: 80 imagens para 104 acabamentos do catálogo
+Na lista: 351 imagens para 414 acabamentos do catálogo
 (o mesmo padrão em MDF e em MDP leva a mesma imagem). Cada uma com a medida
 real que mostra (mm), o veio e a soma (sha256) que o plugin confere.
