@@ -6381,6 +6381,498 @@
    ],
    "bytes": 34323,
    "sha256": "c779e5a230ac38e609a9fd03dadfb8be2363f78b5b1ad066c323f07cc85fa833"
+  },
+  {
+   "ids": [
+    "duratex_bege_papiro",
+    "duratex_bege_papiro_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Bege Papiro",
+   "arquivo": "texturas/duratex_bege_papiro.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    195,
+    175,
+    150
+   ],
+   "bytes": 15304,
+   "sha256": "9925d5a453afc6b5f5bf50d71ef444aad3113d936aebc5b6f455cb68e5b6d138"
+  },
+  {
+   "ids": [
+    "duratex_branco_artico_linha_trama",
+    "duratex_branco_artico_linha_trama_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Branco Ártico Trama",
+   "arquivo": "texturas/duratex_branco_artico_linha_trama.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    236,
+    235,
+    233
+   ],
+   "bytes": 24249,
+   "sha256": "ea687df8bdaced0a1e638dcf56554623e911e6a7f2699963b67a1483a82afa20"
+  },
+  {
+   "ids": [
+    "duratex_camadas_brasileiras"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Camadas Brasileiras",
+   "arquivo": "texturas/duratex_camadas_brasileiras.jpg",
+   "largura": 1200,
+   "altura": 806,
+   "veio": "altura",
+   "cor": [
+    184,
+    131,
+    84
+   ],
+   "bytes": 98761,
+   "sha256": "2046bc162ceaa74829db55ab63f787f8d4ed69ff1738ad4a7527031f24c2bbf4"
+  },
+  {
+   "ids": [
+    "duratex_canelado"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Canelado",
+   "arquivo": "texturas/duratex_canelado.jpg",
+   "largura": 1850,
+   "altura": 2750,
+   "veio": "altura",
+   "cor": [
+    109,
+    109,
+    107
+   ],
+   "bytes": 529110,
+   "sha256": "dc2666063b9322853a568ed762ba2391e868f42fda332c30fffd2075026ca537"
+  },
+  {
+   "ids": [
+    "duratex_carvalho_brun",
+    "duratex_carvalho_brun_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Carvalho Brun",
+   "arquivo": "texturas/duratex_carvalho_brun.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    68,
+    48,
+    33
+   ],
+   "bytes": 349855,
+   "sha256": "b4de23830abcd7677df6141eff794c8b8f95fa83068563f1e9b73aaa66b8155c"
+  },
+  {
+   "ids": [
+    "duratex_chevron"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Chevron",
+   "arquivo": "texturas/duratex_chevron.jpg",
+   "largura": 1200,
+   "altura": 807,
+   "veio": "altura",
+   "cor": [
+    181,
+    155,
+    128
+   ],
+   "bytes": 441017,
+   "sha256": "5333c42edaa4a6d708b22762daa2d3f4ef15d9d320a8cd57f87361519d3979bc"
+  },
+  {
+   "ids": [
+    "duratex_cosmos"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Cosmos",
+   "arquivo": "texturas/duratex_cosmos.jpg",
+   "largura": 1850,
+   "altura": 2750,
+   "veio": "altura",
+   "cor": [
+    248,
+    206,
+    216
+   ],
+   "bytes": 266653,
+   "sha256": "ec3e9de95ad81fdd7387b0a20b124d1678c64778cd27fdf2376754728d4bc58e"
+  },
+  {
+   "ids": [
+    "duratex_delicate"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Delicate",
+   "arquivo": "texturas/duratex_delicate.jpg",
+   "largura": 1850,
+   "altura": 2750,
+   "veio": "altura",
+   "cor": [
+    184,
+    188,
+    193
+   ],
+   "bytes": 451434,
+   "sha256": "09b4a4e0c4cb81e4d4653f1ffaf7d7b42ea23241b7867d8dbf1aa297ce414154"
+  },
+  {
+   "ids": [
+    "duratex_encontros"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Encontros",
+   "arquivo": "texturas/duratex_encontros.jpg",
+   "largura": 1200,
+   "altura": 807,
+   "veio": "altura",
+   "cor": [
+    188,
+    177,
+    152
+   ],
+   "bytes": 599714,
+   "sha256": "81f95864f222c7b4b7382824f83bf42fd3e7d0f394e4abcb6f51992aa6c044ac"
+  },
+  {
+   "ids": [
+    "duratex_galaxia"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Galáxia",
+   "arquivo": "texturas/duratex_galaxia.jpg",
+   "largura": 1200,
+   "altura": 807,
+   "veio": "altura",
+   "cor": [
+    44,
+    37,
+    45
+   ],
+   "bytes": 826207,
+   "sha256": "c2bc3e6c47223bd042a535e017478dd2c512ced4abf20e1459ccd0cd6c3f093d"
+  },
+  {
+   "ids": [
+    "duratex_ginga_com_tapioca"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Ginga com Tapioca",
+   "arquivo": "texturas/duratex_ginga_com_tapioca.jpg",
+   "largura": 1200,
+   "altura": 807,
+   "veio": "altura",
+   "cor": [
+    211,
+    182,
+    162
+   ],
+   "bytes": 555875,
+   "sha256": "928a0ff1e12544e97302c60c001bb21468097f0565f843ef280d2f81ed147466"
+  },
+  {
+   "ids": [
+    "duratex_hibisco",
+    "duratex_hibisco_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Hibisco",
+   "arquivo": "texturas/duratex_hibisco.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    85,
+    47,
+    46
+   ],
+   "bytes": 15332,
+   "sha256": "0e43edfb6a76cf808dcc27b3c9f7be942cfe1607bf03d421550727146456db12"
+  },
+  {
+   "ids": [
+    "duratex_marrom_retro",
+    "duratex_marrom_retro_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Marrom Retrô",
+   "arquivo": "texturas/duratex_marrom_retro.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    114,
+    96,
+    82
+   ],
+   "bytes": 15327,
+   "sha256": "963038ec1f9e5dc02cc387f27af8e4d65ce0a05fe5f64e21c6a638184d8d7d3e"
+  },
+  {
+   "ids": [
+    "duratex_preto_absoluto"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Preto Absoluto",
+   "arquivo": "texturas/duratex_preto_absoluto.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    21,
+    21,
+    21
+   ],
+   "bytes": 557053,
+   "sha256": "d5844651ea649e0cd2eb81b0566f86797ed238218e2b1a358b405f2929783245"
+  },
+  {
+   "ids": [
+    "duratex_timborana_silvestre",
+    "duratex_timborana_silvestre_mdp"
+   ],
+   "fabricante": "Duratex",
+   "nome": "Timborana Silvestre",
+   "arquivo": "texturas/duratex_timborana_silvestre.jpg",
+   "largura": 1500,
+   "altura": 1500,
+   "veio": "altura",
+   "cor": [
+    195,
+    158,
+    103
+   ],
+   "bytes": 482206,
+   "sha256": "24d7f612086f4478598b5e3e28aa3cf02b6813764d72e8d686d7df55781a88ca"
+  },
+  {
+   "ids": [
+    "eucatex_canela_nobre"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Canela Nobre",
+   "arquivo": "texturas/eucatex_canela_nobre.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    186,
+    154,
+    108
+   ],
+   "bytes": 159563,
+   "sha256": "76d5d392a32c1ba7846c99c91aab0a6cefbe0979cb82a1a5c4d23e7331c6f557"
+  },
+  {
+   "ids": [
+    "eucatex_curupixa_real"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Curupixa Real",
+   "arquivo": "texturas/eucatex_curupixa_real.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    198,
+    171,
+    112
+   ],
+   "bytes": 215197,
+   "sha256": "c07547d48c543ad661cb25809fbb6d1acdc3e7c65a0964b87959b07269e560e1"
+  },
+  {
+   "ids": [
+    "eucatex_escovado_mineral"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Escovado Mineral",
+   "arquivo": "texturas/eucatex_escovado_mineral.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    65,
+    66,
+    60
+   ],
+   "bytes": 107273,
+   "sha256": "ece3d45f6c7303bea0b6b8d9b60f723b32d1244e374eb226a5178254f9e1560c"
+  },
+  {
+   "ids": [
+    "eucatex_escovado_silver"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Escovado Silver",
+   "arquivo": "texturas/eucatex_escovado_silver.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    211,
+    214,
+    207
+   ],
+   "bytes": 140993,
+   "sha256": "0c30aa08d71b03bb6db069a5770b94db6039960df2127635cb63f9f3817a5571"
+  },
+  {
+   "ids": [
+    "eucatex_freijo_safira"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Freijó Safira",
+   "arquivo": "texturas/eucatex_freijo_safira.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    167,
+    127,
+    66
+   ],
+   "bytes": 284746,
+   "sha256": "6ea284f7eb28b9e0dec06ed1849dadeff69aca2885cacdc6184aee8ce28b88b1"
+  },
+  {
+   "ids": [
+    "eucatex_granito_onix"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Granito Ônix",
+   "arquivo": "texturas/eucatex_granito_onix.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    40,
+    41,
+    45
+   ],
+   "bytes": 233656,
+   "sha256": "37f77bcf789adfc2a78ef77ba964740a0b30665d2ff13c0720bc2dbfb04633b2"
+  },
+  {
+   "ids": [
+    "eucatex_jatoba_terroso"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Jatobá Terroso",
+   "arquivo": "texturas/eucatex_jatoba_terroso.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    132,
+    102,
+    64
+   ],
+   "bytes": 146212,
+   "sha256": "58c8fa3ca86f714be9b2b74fdad73b1b4c59cf388de7b14e655fc27acaf4b878"
+  },
+  {
+   "ids": [
+    "eucatex_jequitiba_solar"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Jequitibá Solar",
+   "arquivo": "texturas/eucatex_jequitiba_solar.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    204,
+    165,
+    112
+   ],
+   "bytes": 204088,
+   "sha256": "d3e760d602163e3c07253b3c590fc6bebd68ef78005a80f7339c458c48e65170"
+  },
+  {
+   "ids": [
+    "eucatex_nero_marquina"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Nero Marquina",
+   "arquivo": "texturas/eucatex_nero_marquina.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    40,
+    41,
+    45
+   ],
+   "bytes": 178502,
+   "sha256": "6bc6c1877de01314c037eab78c6f255eac8039e5ef3e42c2ba631d040993c5e5"
+  },
+  {
+   "ids": [
+    "eucatex_nogueira_ouro"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Nogueira Ouro",
+   "arquivo": "texturas/eucatex_nogueira_ouro.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    193,
+    149,
+    74
+   ],
+   "bytes": 110892,
+   "sha256": "1f736c9155266ea22f29b45170a105032545ac5dc9ea03a46c39d79f19c7a895"
+  },
+  {
+   "ids": [
+    "eucatex_perla_ripado"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Perla Ripado",
+   "arquivo": "texturas/eucatex_perla_ripado.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    165,
+    157,
+    150
+   ],
+   "bytes": 119472,
+   "sha256": "c0726bf6df69abc098845347155cd00f0bd56e9d8717bb06679e564ee24e5b58"
+  },
+  {
+   "ids": [
+    "eucatex_tauari_ambar"
+   ],
+   "fabricante": "Eucatex",
+   "nome": "Tauari Âmbar",
+   "arquivo": "texturas/eucatex_tauari_ambar.jpg",
+   "largura": 1200,
+   "altura": 800,
+   "veio": "altura",
+   "cor": [
+    184,
+    146,
+    89
+   ],
+   "bytes": 124710,
+   "sha256": "eea40fc6d9e70e498a01a80121072e564999844941af5c4d28601ec9032da8fb"
   }
  ]
 }

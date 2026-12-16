@@ -14,6 +14,6 @@ Eucatex (a imagem do padrão na página de cada produto). A Eulide não
 publica texturas: as lâminas dela vêm das fotos da loja Madeiranit, com a
 face endireitada e espelhada como a lâmina casada.
 
-Na lista: 351 imagens para 414 acabamentos do catálogo
+Na lista: 378 imagens para 447 acabamentos do catálogo
 (o mesmo padrão em MDF e em MDP leva a mesma imagem). Cada uma com a medida
 real que mostra (mm), o veio e a soma (sha256) que o plugin confere.
