@@ -11,8 +11,9 @@ empresa. Publicado em https://texturas.cliqueecorte.com.br/ .
 As imagens são dos fabricantes, que as publicam para os projetistas:
 a Guararapes (a pasta de texturas do site dela), a Arauco, a Duratex e a
 Eucatex (a imagem do padrão na página de cada produto). A Eulide não
-publica texturas: as lâminas dela vêm das fotos da loja Madeiranit, com a
-face endireitada e espelhada como a lâmina casada.
+publica texturas: as lâminas dela vêm das fotos da folha de lâmina natural
+inteira da LamiBrasil — 4 folhas de uns 30 cm lado a lado, como a lâmina
+avulsa, sem espelho e com as pontas emendadas sem corte.
 
 Na lista: 378 imagens para 447 acabamentos do catálogo
 (o mesmo padrão em MDF e em MDP leva a mesma imagem). Cada uma com a medida
